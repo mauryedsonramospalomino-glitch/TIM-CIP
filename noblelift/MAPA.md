@@ -32,7 +32,7 @@ No se publican precios, costos ni datos de clientes. Quedaron fuera por falta de
 
 ## Pendientes sugeridos
 
-1. Poner el WhatsApp y correo reales en `assets/config.js`.
+1. Contacto configurado en `assets/config.js`: WhatsApp +51 998 101 320 y mramos@cipsa.com.pe.
 2. Reemplazar los íconos de los equipos por fotos oficiales de Noblelift (con autorización de uso de marca).
 3. Escribir los 3 artículos marcados como "Próximamente".
 4. Dominio propio (por ejemplo `noblelift.pe` o un subdominio de CIPTECH) y Google Analytics / Search Console.
