@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y cotizaciones | Noblelift Perú</title>
+<meta name="description" content="Solicita una cotización de transpaletas, apiladores o montacargas Noblelift en Perú. Respuesta por WhatsApp o correo.">
+<meta property="og:title" content="Contacto y cotizaciones | Noblelift Perú">
+<meta property="og:description" content="Solicita una cotización de transpaletas, apiladores o montacargas Noblelift en Perú. Respuesta por WhatsApp o correo.">
+<meta property="og:locale" content="es_PE">
+<link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="index.html">NOBLELIFT <span>Perú</span></a>
+    <button class="boton-menu" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Principal"><ul class="menu" id="menu-principal">
+      <li><a href="index.html">Inicio</a></li><li><a href="productos.html">Equipos</a></li><li><a href="blog/litio-vs-plomo-acido.html">Litio vs. plomo-ácido</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="contacto.html" aria-current="page">Contacto</a></li><li><a class="cta-menu" href="contacto.html#cotizar">Cotizar</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main>
+
+<section class="articulo-cabecera"><div class="contenedor">
+  <h1>Cotiza tu equipo Noblelift</h1>
+  <p class="meta">Cuéntanos qué necesitas y te respondemos con precio, disponibilidad y plazo de entrega.</p>
+</div></section>
+<section class="bloque"><div class="contenedor">
+  <div class="calculadora">
+    <div class="tarjeta" id="cotizar">
+      <h2>Solicitud de cotización</h2>
+      <form class="contacto" id="form-cotizar">
+        <div class="dos-col">
+          <div><label for="f-nombre">Nombre y apellido</label><input id="f-nombre" required autocomplete="name"></div>
+          <div><label for="f-empresa">Empresa</label><input id="f-empresa" required autocomplete="organization"></div>
+        </div>
+        <div class="dos-col">
+          <div><label for="f-ruc">RUC (opcional)</label><input id="f-ruc" inputmode="numeric" pattern="[0-9]{11}" title="11 dígitos"></div>
+          <div><label for="f-ciudad">Ciudad</label><input id="f-ciudad" required placeholder="Lima, Arequipa, Trujillo…"></div>
+        </div>
+        <div class="dos-col">
+          <div><label for="f-equipo">Equipo de interés</label><select id="f-equipo"><option>PTE15N</option><option>PTE15Q2-B</option><option>PT20Q2-B</option><option>PT20N</option><option>PT20L-Li</option><option>PS16L</option><option>PS16N</option><option>PS20L</option><option>PS20N</option><option>FE4P20Q</option><option>SC12E</option><option>AC20</option><option>Aún no lo sé, necesito asesoría</option></select></div>
+          <div><label for="f-cantidad">Cantidad</label><input id="f-cantidad" type="number" min="1" value="1"></div>
+        </div>
+        <div><label for="f-mensaje">Detalles de tu operación</label><textarea id="f-mensaje" placeholder="Peso de las cargas, altura de racks, turnos de trabajo, fecha en que necesitas el equipo…"></textarea></div>
+        <div style="display:flex;flex-wrap:wrap;gap:.6rem">
+          <button class="btn btn-primario" type="submit" data-via="whatsapp">Enviar por WhatsApp</button>
+          <button class="btn btn-azul" type="submit" data-via="correo">Enviar por correo</button>
+        </div>
+        <p class="nota">Tus datos se usan solo para responder esta solicitud.</p>
+      </form>
+    </div>
+    <div>
+      <div class="tarjeta" style="margin-bottom:1rem">
+        <h2>Atención directa</h2>
+        <p><strong>WhatsApp:</strong> <a data-whatsapp="Hola, quisiera información sobre equipos Noblelift." href="#">Escríbenos</a></p>
+        <p><strong>Correo:</strong> <a data-correo href="#"></a></p>
+        <p><strong>Horario:</strong> <span data-horario></span></p>
+      </div>
+      <div class="tarjeta">
+        <h2>Qué incluye tu cotización</h2>
+        <ul>
+          <li>Precio del equipo y forma de pago</li>
+          <li>Disponibilidad en stock o plazo de importación</li>
+          <li>Garantía, puesta en marcha y capacitación</li>
+          <li>Opciones de mantenimiento preventivo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+<script>
+(function(){
+  var form=document.getElementById('form-cotizar'), via='whatsapp';
+  form.querySelectorAll('[data-via]').forEach(function(b){b.addEventListener('click',function(){via=b.getAttribute('data-via');});});
+  var p=new URLSearchParams(location.search).get('modelo');
+  if(p){var s=document.getElementById('f-equipo');for(var i=0;i<s.options.length;i++)if(s.options[i].text===p)s.selectedIndex=i;}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    function g(id){return document.getElementById(id).value.trim();}
+    var texto='Solicitud de cotización Noblelift\n'+
+      'Nombre: '+g('f-nombre')+'\nEmpresa: '+g('f-empresa')+(g('f-ruc')?'\nRUC: '+g('f-ruc'):'')+
+      '\nCiudad: '+g('f-ciudad')+'\nEquipo: '+g('f-equipo')+'\nCantidad: '+g('f-cantidad')+
+      (g('f-mensaje')?'\nDetalles: '+g('f-mensaje'):'');
+    var cfg=window.NOBLELIFT_PE||{};
+    if(via==='correo'){
+      location.href='mailto:'+cfg.CORREO+'?subject='+encodeURIComponent('Cotización Noblelift - '+g('f-empresa'))+'&body='+encodeURIComponent(texto);
+    } else {
+      window.open(window.enlaceWhatsApp(texto),'_blank','noopener');
+    }
+  });
+})();
+</script>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="rejilla">
+      <div><h4>Noblelift Perú</h4><p>Equipos de manipulación de carga eléctricos con batería de litio. Venta, repuestos y servicio técnico en Perú.</p></div>
+      <div><h4>Equipos</h4><ul>
+        <li><a href="productos.html#transpaletas">Transpaletas eléctricas</a></li>
+        <li><a href="productos.html#apiladores">Apiladores eléctricos</a></li>
+        <li><a href="productos.html#montacargas">Montacargas</a></li>
+        <li><a href="productos.html#otros">Plataformas y manuales</a></li></ul></div>
+      <div><h4>Aprende</h4><ul>
+        <li><a href="blog/litio-vs-plomo-acido.html">Litio vs. plomo-ácido</a></li>
+        <li><a href="blog/index.html">Todos los artículos</a></li></ul></div>
+      <div><h4>Contacto</h4><ul>
+        <li><a data-whatsapp="Hola, quisiera información sobre equipos Noblelift." href="#">WhatsApp</a></li>
+        <li><a data-correo href="#"></a></li>
+        <li data-horario></li></ul></div>
+    </div>
+    <p class="legal">© <span data-anio></span> CIPTECH · Distribuidor de equipos Noblelift en Perú. Noblelift es una marca registrada de su titular. Precios en soles o dólares, según cotización, no incluyen IGV salvo indicación.</p>
+  </div>
+</footer>
+<a class="whatsapp-flotante" data-whatsapp="Hola, vengo de la web de Noblelift Perú y quisiera una cotización." href="#">WhatsApp</a>
+<script src="assets/config.js"></script>
+<script src="assets/sitio.js"></script>
+</body>
+</html>
