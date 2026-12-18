@@ -19,9 +19,11 @@
     a.rel = 'noopener';
   });
   document.querySelectorAll('[data-correo]').forEach(function (a) {
+    if (!cfg.CORREO) { (a.closest('li, p') || a).hidden = true; return; }
     a.href = 'mailto:' + cfg.CORREO;
     if (!a.textContent.trim()) a.textContent = cfg.CORREO;
   });
+  if (!cfg.CORREO) document.querySelectorAll('[data-via="correo"]').forEach(function (b) { b.hidden = true; });
   document.querySelectorAll('[data-horario]').forEach(function (el) { el.textContent = cfg.HORARIO; });
   document.querySelectorAll('[data-anio]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

@@ -4,8 +4,8 @@
  * WHATSAPP: código de país + número, sin "+" ni espacios (ej. 51987654321).
  */
 window.NOBLELIFT_PE = {
-  WHATSAPP: "51900000000",          // TODO: número comercial real
-  CORREO: "ventas@ejemplo.com.pe",   // TODO: correo comercial real
+  WHATSAPP: "51998101320",
+  CORREO: "",                        // vacío = se oculta el correo en todo el sitio
   EMPRESA: "CIPTECH — Distribuidor Noblelift en Perú",
   HORARIO: "Lunes a viernes, 8:30 a. m. a 6:00 p. m."
 };
