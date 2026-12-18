@@ -5,7 +5,7 @@
  */
 window.NOBLELIFT_PE = {
   WHATSAPP: "51998101320",
-  CORREO: "",                        // vacío = se oculta el correo en todo el sitio
+  CORREO: "mramos@cipsa.com.pe",     // vacío = se oculta el correo en todo el sitio
   EMPRESA: "CIPTECH — Distribuidor Noblelift en Perú",
   HORARIO: "Lunes a viernes, 8:30 a. m. a 6:00 p. m."
 };
