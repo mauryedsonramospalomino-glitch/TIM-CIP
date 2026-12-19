@@ -37,4 +37,4 @@ No se publican precios, costos ni datos de clientes. Quedaron fuera por falta de
 
 1. Contacto configurado en `assets/config.js`: WhatsApp +51 998 101 320 y mramos@cipsa.com.pe.
 2. Reemplazar los íconos de los equipos por fotos oficiales de Noblelift (con autorización de uso de marca).
-4. Dominio propio (por ejemplo `noblelift.pe` o un subdominio de CIPTECH) y Google Analytics / Search Console.
+3. Dominio propio (por ejemplo `noblelift.pe` o un subdominio de CIPTECH) y Google Analytics / Search Console.
