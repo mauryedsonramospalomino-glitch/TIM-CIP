@@ -10,7 +10,7 @@ URL al publicarse en GitHub Pages: `https://mauryedsonramospalomino-glitch.githu
 | Página | Archivo | Objetivo | Llamado a la acción |
 |---|---|---|---|
 | Inicio | `index.html` | Presentar la marca, las 4 líneas de equipos y por qué litio | Cotizar / Ver equipos |
-| Equipos | `productos.html` | Catálogo con filtro por tipo y especificaciones de cada modelo | Cotizar el modelo por WhatsApp |
+| Equipos | `productos.html` | Dos secciones: **En stock en Lima** (12 equipos con foto y ficha) y **Bajo pedido** (103 modelos de la línea Noblelift con foto, capacidad, tipo y ficha técnica) | Cotizar el modelo por WhatsApp |
 | Litio vs. plomo-ácido | `blog/litio-vs-plomo-acido.html` | Artículo guía (el equivalente al ejemplo de Flux Power, con contenido propio) + tabla comparativa + calculadora de ahorro en soles + preguntas frecuentes | Pedir un cálculo / Cotizar |
 | Blog | `blog/index.html` | Índice de los 4 artículos | Leer artículo |
 | Transpaleta o apilador | `blog/transpaleta-o-apilador.html` | Qué medir antes de cotizar y qué modelo elegir | Hablar con un asesor |
@@ -27,6 +27,12 @@ URL al publicarse en GitHub Pages: `https://mauryedsonramospalomino-glitch.githu
 
 No se publican precios, costos ni datos de clientes. Quedaron fuera por falta de ficha técnica: PTE20N, PTE20Q2-B, PTB20-C, ET20MH, MES150, ACX 10E.
 
+## Fotos y fichas técnicas
+
+- `assets/equipos/`: fotos de cada modelo, recortadas del catálogo CIPTECH 2026.
+- `docs/noblelift-guia-de-productos-2026.pdf`: guía oficial Noblelift. El botón "Ficha técnica" abre la página de la serie.
+- `docs/catalogo-noblelift-ciptech-2026.pdf`: catálogo CIPTECH completo.
+
 ## Archivos compartidos
 
 - `assets/config.js` — **editar antes de publicar**: número de WhatsApp, correo y horario. Un solo lugar para todo el sitio.
@@ -36,5 +42,4 @@ No se publican precios, costos ni datos de clientes. Quedaron fuera por falta de
 ## Pendientes sugeridos
 
 1. Contacto configurado en `assets/config.js`: WhatsApp +51 998 101 320 y mramos@cipsa.com.pe.
-2. Reemplazar los íconos de los equipos por fotos oficiales de Noblelift (con autorización de uso de marca).
-3. Dominio propio (por ejemplo `noblelift.pe` o un subdominio de CIPTECH) y Google Analytics / Search Console.
+2. Dominio propio (por ejemplo `noblelift.pe` o un subdominio de CIPTECH) y Google Analytics / Search Console.
