@@ -30,7 +30,7 @@ No se publican precios, costos ni datos de clientes. Quedaron fuera por falta de
 ## Fotos y fichas técnicas
 
 - `assets/equipos/`: fotos de cada modelo, recortadas del catálogo CIPTECH 2026.
-- `docs/noblelift-guia-de-productos-2026.pdf`: guía oficial Noblelift. El botón "Ficha técnica" abre la página de la serie.
+- `docs/noblelift-guia-de-productos-2026.pdf`: guía de productos Noblelift 2026 en español, con los datos de contacto de Maury Ramos (reemplazó a la versión en inglés). El botón "Ficha técnica" abre la página de la serie.
 - `docs/catalogo-noblelift-ciptech-2026.pdf`: catálogo CIPTECH completo.
 
 ## Archivos compartidos
