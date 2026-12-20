@@ -1,9 +1,9 @@
 # Mapa del sitio Noblelift Perú
 
 Sitio público, estático (HTML + CSS + JS, sin dependencias), en español para el mercado peruano.
-Vive en la carpeta `noblelift/` y no modifica la app interna de ventas (`index.html` en la raíz).
+Vive en la carpeta `equipos/` y no modifica la app interna de ventas (`index.html` en la raíz).
 
-URL al publicarse en GitHub Pages: `https://mauryedsonramospalomino-glitch.github.io/TIM-CIP/noblelift/`
+URL al publicarse en GitHub Pages: `https://mauryedsonramospalomino-glitch.github.io/TIM-CIP/equipos/` (las direcciones antiguas `/noblelift/...` redirigen aquí, y `noblelift/docs/` conserva una copia de los PDF para los enlaces ya enviados a clientes)
 
 ## Páginas
 
