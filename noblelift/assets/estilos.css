@@ -141,3 +141,26 @@ form.contacto textarea{min-height:7rem}
 .legal{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;font-size:.8rem}
 .whatsapp-flotante{position:fixed;right:1.1rem;bottom:1.1rem;background:#25d366;color:#fff;border-radius:2rem;padding:.75rem 1.1rem;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);z-index:30}
 [id]{scroll-margin-top:5rem}
+/* Disponibilidad y catálogo bajo pedido */
+.figura-equipo img{max-height:100%;max-width:100%;object-fit:contain;mix-blend-mode:multiply}
+.figura-equipo.foto{background:#fff;border:1px solid var(--borde);height:11rem;padding:.4rem}
+.chip-stock{background:var(--verde-suave);color:var(--verde)}
+.chip-pedido{background:var(--naranja-suave);color:var(--naranja-osc)}
+.pestanas{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));margin-bottom:2rem}
+.pestana{display:block;text-decoration:none;color:inherit;border:2px solid var(--borde);border-radius:var(--radio);padding:1.1rem 1.25rem;background:#fff}
+.pestana strong{display:block;font-size:1.15rem}
+.pestana.stock{border-color:var(--verde)}
+.pestana.pedido{border-color:var(--naranja)}
+.rejilla-mini{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr))}
+.mini{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:.8rem;display:flex;flex-direction:column}
+.mini img{width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}
+.mini h4{margin:.4rem 0 .1rem;font-size:1rem;overflow-wrap:anywhere}
+.mini .cap{font-weight:600;font-size:.88rem}
+.mini .tipo{color:var(--gris);font-size:.82rem;margin:.15rem 0 .6rem}
+.mini .acciones{margin-top:auto;display:flex;gap:.4rem;flex-wrap:wrap}
+.mini .acciones a{font-size:.8rem;padding:.35rem .6rem;border-radius:.4rem;text-decoration:none;font-weight:600}
+.mini .ficha{border:1px solid var(--azul);color:var(--azul)}
+.mini .cot{background:var(--naranja);color:#fff}
+.aviso-pedido{background:var(--naranja-suave);border-left:4px solid var(--naranja);padding:1rem 1.25rem;border-radius:.4rem;margin:0 0 1.5rem}
+.aviso-stock{background:var(--verde-suave);border-left:4px solid var(--verde);padding:1rem 1.25rem;border-radius:.4rem;margin:0 0 1.5rem}
+.descargas{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
