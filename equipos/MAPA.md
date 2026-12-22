@@ -43,3 +43,6 @@ No se publican precios, costos ni datos de clientes. Quedaron fuera por falta de
 
 1. Contacto configurado en `assets/config.js`: WhatsApp +51 998 101 320 y mramos@cipsa.com.pe.
 2. Dominio propio (por ejemplo `noblelift.pe` o un subdominio de CIPTECH) y Google Analytics / Search Console.
+
+## Fichas propias
+- `fichas/acx-transpaleta-tijera.html`: ficha web de las transpaletas de tijera ACX10M, ACX15M y ACX10E (no están en la guía PDF). Las tarjetas de estos modelos en "Equipos bajo pedido" enlazan aquí. Sin precios.
